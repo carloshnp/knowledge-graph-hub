@@ -1,0 +1,324 @@
+{
+  "hub_title": "Knowledge Graph Hub",
+  "default_slug": "ml-ai",
+  "generated_on": "2026-12-26",
+  "registered_count": 8,
+  "live_count": 8,
+  "graphs": [
+    {
+      "slug": "ml-ai",
+      "title": "ML & AI Knowledge Graph: Canonical Curriculum & Theory Atlas",
+      "short_title": "ML / AI",
+      "tagline": "Foundations to Frontier ML & AI",
+      "version": "2.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/ml-ai.json",
+      "yaml_url": null,
+      "report_url": "graphs/ml-ai-report.md",
+      "domain_profile": {
+        "require_equations": true,
+        "math_enabled": true
+      },
+      "stats": {
+        "total_nodes": 129,
+        "core_nodes": 122,
+        "optional_theory_nodes": 7,
+        "total_edges": 377,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 3440,
+        "total_papers": 1191,
+        "total_resources": 724,
+        "owned_books_total": 33,
+        "total_estimated_hours": 1798
+      }
+    },
+    {
+      "slug": "finance-trading",
+      "title": "Finance & Trading Knowledge Graph: Quantitative Finance, Trading & ML/AI Atlas",
+      "short_title": "FINANCE & TRADING",
+      "tagline": "Quantitative Finance, Trading & ML/AI Applications",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/finance-trading.json",
+      "yaml_url": null,
+      "report_url": "graphs/finance-trading-report.md",
+      "domain_profile": {
+        "require_equations": true,
+        "math_enabled": true,
+        "optional_lane_label": "Optional stochastic & measure theory (L0.T1-T5)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#8B5CF6",
+          "L2": "#06B6D4",
+          "L3": "#10B981",
+          "L4": "#14B8A6",
+          "L5": "#F59E0B",
+          "L6": "#F97316",
+          "L7": "#EF4444",
+          "L8": "#EC4899",
+          "L9": "#A855F7"
+        }
+      },
+      "stats": {
+        "total_nodes": 104,
+        "core_nodes": 99,
+        "optional_theory_nodes": 5,
+        "total_edges": 223,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 2402,
+        "total_papers": 642,
+        "total_resources": 398,
+        "owned_books_total": 15,
+        "total_estimated_hours": 1682
+      }
+    },
+    {
+      "slug": "materials-engineering",
+      "title": "Materials Science & Engineering Knowledge Graph: Canonical Curriculum & Theory Atlas",
+      "short_title": "MATERIALS ENG",
+      "tagline": "Structure, Properties, Processing & AI Materials Engineering",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/materials-engineering.json",
+      "yaml_url": null,
+      "report_url": "graphs/materials-engineering-report.md",
+      "domain_profile": {
+        "require_equations": true,
+        "math_enabled": true,
+        "optional_lane_label": "Optional continuum & quantum deepening (L0.T1-T5)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#8B5CF6",
+          "L2": "#0EA5E9",
+          "L3": "#14B8A6",
+          "L4": "#10B981",
+          "L5": "#F59E0B",
+          "L6": "#F97316",
+          "L7": "#EF4444",
+          "L8": "#EC4899",
+          "L9": "#A855F7"
+        }
+      },
+      "stats": {
+        "total_nodes": 100,
+        "core_nodes": 95,
+        "optional_theory_nodes": 5,
+        "total_edges": 306,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 2432,
+        "total_papers": 632,
+        "total_resources": 385,
+        "owned_books_total": 9,
+        "total_estimated_hours": 1530
+      }
+    },
+    {
+      "slug": "marketing-business",
+      "title": "Marketing & Business Knowledge Graph: Strategy, Brand Science & 2026 Digital Marketing",
+      "short_title": "MARKETING & BIZ",
+      "tagline": "Business Strategy, Brand Science & 2026 Digital Marketing",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/marketing-business.json",
+      "yaml_url": null,
+      "report_url": "graphs/marketing-business-report.md",
+      "domain_profile": {
+        "require_equations": false,
+        "math_enabled": true,
+        "optional_lane_label": "Optional economics & causal theory (L0.T1-T4)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#3B82F6",
+          "L2": "#8B5CF6",
+          "L3": "#06B6D4",
+          "L4": "#10B981",
+          "L5": "#14B8A6",
+          "L6": "#F59E0B",
+          "L7": "#F97316",
+          "L8": "#EF4444",
+          "L9": "#EC4899"
+        }
+      },
+      "stats": {
+        "total_nodes": 100,
+        "core_nodes": 96,
+        "optional_theory_nodes": 4,
+        "total_edges": 318,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 2251,
+        "total_papers": 579,
+        "total_resources": 407,
+        "owned_books_total": 7,
+        "total_estimated_hours": 1026
+      }
+    },
+    {
+      "slug": "physics-nanotech",
+      "title": "Physics & Nanotechnology Knowledge Graph: Foundations through Quantum & Nanoscale Engineering",
+      "short_title": "PHYSICS & NANO",
+      "tagline": "Foundational Physics through Quantum & Nanoscale Engineering",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/physics-nanotech.json",
+      "yaml_url": null,
+      "report_url": "graphs/physics-nanotech-report.md",
+      "domain_profile": {
+        "require_equations": true,
+        "math_enabled": true,
+        "optional_lane_label": "Optional mathematical physics & QFT (L0.T1-T5)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#8B5CF6",
+          "L2": "#06B6D4",
+          "L3": "#10B981",
+          "L4": "#14B8A6",
+          "L5": "#F59E0B",
+          "L6": "#F97316",
+          "L7": "#EF4444",
+          "L8": "#EC4899",
+          "L9": "#A855F7"
+        }
+      },
+      "stats": {
+        "total_nodes": 100,
+        "core_nodes": 95,
+        "optional_theory_nodes": 5,
+        "total_edges": 217,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 2250,
+        "total_papers": 532,
+        "total_resources": 397,
+        "owned_books_total": 6,
+        "total_estimated_hours": 1624
+      }
+    },
+    {
+      "slug": "japanese-language",
+      "title": "Japanese Language Knowledge Graph: Phonology, Morphosyntax, Pragmatics, N1 Mastery & SLA Tooling",
+      "short_title": "JAPANESE",
+      "tagline": "Phonology, Morphosyntax, Pragmatics, N1 Mastery & SLA Tooling",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/japanese-language.json",
+      "yaml_url": null,
+      "report_url": "graphs/japanese-language-report.md",
+      "domain_profile": {
+        "require_equations": false,
+        "math_enabled": false,
+        "optional_lane_label": "Optional linguistics & SLA theory (L0.T1-T4)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#3B82F6",
+          "L2": "#06B6D4",
+          "L3": "#14B8A6",
+          "L4": "#10B981",
+          "L5": "#8B5CF6",
+          "L6": "#F59E0B",
+          "L7": "#F97316",
+          "L8": "#EF4444",
+          "L9": "#EC4899"
+        }
+      },
+      "stats": {
+        "total_nodes": 94,
+        "core_nodes": 90,
+        "optional_theory_nodes": 4,
+        "total_edges": 306,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 1901,
+        "total_papers": 493,
+        "total_resources": 386,
+        "owned_books_total": 0,
+        "total_estimated_hours": 763
+      }
+    },
+    {
+      "slug": "russian-language",
+      "title": "Russian Language Knowledge Graph: Phonology, Cyrillic, Case & Aspect Morphosyntax, C1 Mastery & SLA Tooling",
+      "short_title": "RUSSIAN",
+      "tagline": "Phonology, Cyrillic, Case & Aspect Morphosyntax, C1 Mastery & SLA Tooling",
+      "version": "3.0.0",
+      "generated_on": "2026-12-25",
+      "graph_url": "graphs/russian-language.json",
+      "yaml_url": null,
+      "report_url": "graphs/russian-language-report.md",
+      "domain_profile": {
+        "require_equations": false,
+        "math_enabled": false,
+        "optional_lane_label": "Optional Slavic linguistics & SLA theory (L0.T1-T4)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#3B82F6",
+          "L2": "#06B6D4",
+          "L3": "#14B8A6",
+          "L4": "#10B981",
+          "L5": "#8B5CF6",
+          "L6": "#F59E0B",
+          "L7": "#F97316",
+          "L8": "#EF4444",
+          "L9": "#EC4899"
+        }
+      },
+      "stats": {
+        "total_nodes": 94,
+        "core_nodes": 90,
+        "optional_theory_nodes": 4,
+        "total_edges": 308,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 1894,
+        "total_papers": 503,
+        "total_resources": 379,
+        "owned_books_total": 0,
+        "total_estimated_hours": 718
+      }
+    },
+    {
+      "slug": "arabic-language",
+      "title": "Arabic Language Knowledge Graph: Abjad Script, Root-Pattern Morphology, Diglossia, C1 Mastery & SLA Tooling",
+      "short_title": "ARABIC",
+      "tagline": "Abjad Script, Root-Pattern Morphology, Diglossia, C1 Mastery & SLA Tooling",
+      "version": "3.0.0",
+      "generated_on": "2026-12-26",
+      "graph_url": "graphs/arabic-language.json",
+      "yaml_url": null,
+      "report_url": "graphs/arabic-language-report.md",
+      "domain_profile": {
+        "require_equations": false,
+        "math_enabled": false,
+        "optional_lane_label": "Optional Semitic linguistics & SLA theory (L0.T1-T4)",
+        "layer_colors": {
+          "L0": "#6366F1",
+          "L1": "#3B82F6",
+          "L2": "#06B6D4",
+          "L3": "#14B8A6",
+          "L4": "#10B981",
+          "L5": "#8B5CF6",
+          "L6": "#F59E0B",
+          "L7": "#F97316",
+          "L8": "#EF4444",
+          "L9": "#EC4899"
+        }
+      },
+      "stats": {
+        "total_nodes": 94,
+        "core_nodes": 90,
+        "optional_theory_nodes": 4,
+        "total_edges": 325,
+        "total_layers": 10,
+        "total_tracks": 6,
+        "total_subconcepts": 1915,
+        "total_papers": 503,
+        "total_resources": 380,
+        "owned_books_total": 0,
+        "total_estimated_hours": 675
+      }
+    }
+  ]
+}
